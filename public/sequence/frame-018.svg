@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="hsl(179.865267138484, 85%, 18%)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#06060b" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="stroke1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="hsl(179.865267138484, 90%, 60%)"/>
+      <stop offset="100%" stop-color="hsl(8.296818135360983, 90%, 60%)"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <g filter="url(#glow)" fill="none" stroke="url(#stroke1)" stroke-width="2">
+    <path d="M191.90,307.35 L376.19,173.45 L584.29,266.10 L608.10,492.65 L423.81,626.55 L215.71,533.90 Z" opacity="0.85"/>
+    <path d="M388.52,536.68 L275.89,458.40 L287.37,321.72 L411.48,263.32 L524.11,341.60 L512.63,478.28 Z" opacity="0.7"/>
+    <path d="M466.19,473.51 L369.43,494.08 L303.24,420.57 L333.81,326.49 L430.57,305.92 L496.76,379.43 Z" opacity="0.95" stroke-width="3"/>
+  </g>
+  <g fill="hsl(179.865267138484, 90%, 70%)" opacity="0.7">
+    <circle cx="687.07" cy="332.67" r="2.5"/><circle cx="686.52" cy="486.50" r="2.5"/><circle cx="595.77" cy="608.47" r="2.5"/><circle cx="461.01" cy="660.12" r="2.5"/><circle cx="324.81" cy="649.05" r="2.5"/><circle cx="202.17" cy="585.77" r="2.5"/><circle cx="117.14" cy="466.34" r="2.5"/><circle cx="112.81" cy="313.29" r="2.5"/><circle cx="200.74" cy="187.81" r="2.5"/><circle cx="337.89" cy="135.21" r="2.5"/><circle cx="475.22" cy="150.86" r="2.5"/><circle cx="594.40" cy="217.44" r="2.5"/>
+  </g>
+  <text x="770" y="770" font-family="monospace" font-size="14" fill="rgba(255,255,255,0.4)" text-anchor="end">FRAME 018/30</text>
+</svg>

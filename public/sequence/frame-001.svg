@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="hsl(188, 85%, 18%)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#06060b" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="stroke1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="hsl(188, 90%, 60%)"/>
+      <stop offset="100%" stop-color="hsl(37, 90%, 60%)"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <g filter="url(#glow)" fill="none" stroke="url(#stroke1)" stroke-width="2">
+    <path d="M640.00,400.00 L520.00,607.85 L280.00,607.85 L160.00,400.00 L280.00,192.15 L520.00,192.15 Z" opacity="0.85"/>
+    <path d="M585.00,400.00 L492.50,560.21 L307.50,560.21 L215.00,400.00 L307.50,239.79 L492.50,239.79 Z" opacity="0.7"/>
+    <path d="M490.00,400.00 L445.00,477.94 L355.00,477.94 L310.00,400.00 L355.00,322.06 L445.00,322.06 Z" opacity="0.95" stroke-width="3"/>
+  </g>
+  <g fill="hsl(188, 90%, 70%)" opacity="0.7">
+    <circle cx="680.00" cy="400.00" r="2.5"/><circle cx="657.06" cy="548.41" r="2.5"/><circle cx="549.09" cy="658.24" r="2.5"/><circle cx="400.00" cy="682.82" r="2.5"/><circle cx="267.57" cy="629.38" r="2.5"/><circle cx="174.12" cy="530.41" r="2.5"/><circle cx="125.59" cy="400.00" r="2.5"/><circle cx="146.13" cy="253.43" r="2.5"/><circle cx="250.11" cy="140.38" r="2.5"/><circle cx="400.00" cy="111.76" r="2.5"/><circle cx="534.56" cy="166.94" r="2.5"/><circle cx="625.17" cy="270.00" r="2.5"/>
+  </g>
+  <text x="770" y="770" font-family="monospace" font-size="14" fill="rgba(255,255,255,0.4)" text-anchor="end">FRAME 001/30</text>
+</svg>
